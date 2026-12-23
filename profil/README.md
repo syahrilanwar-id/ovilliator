@@ -51,3 +51,11 @@ Semua di bawah batas karakter (Instagram dan Threads 150, TikTok 80).
 - Caption yang menulis "(AI)" atau "#OviAI" dan yang menyebut "link affiliate" di fase awal tidak sesuai guideline.
 - Aktifkan label AI platform di setiap post.
 - TikTok masih 0 video: reels Instagram bisa dijadwalkan ulang ke TikTok lewat Metricool.
+
+## Cover highlight
+
+Ada di folder `highlight/`, ukuran story 1080×1920 dengan ikon di tengah:
+`01-kenalan.png` (hati, pink), `02-skor-ovi.png` (bintang, sage),
+`03-tanya-ovi.png` (balon tanya, pink), `04-gak-perlu-beli.png` (tas dicoret, sage).
+`pratinjau.png` menunjukkan tampilannya di lingkaran highlight.
+Buat ulang dengan `python3 highlight/buat_cover.py`.
