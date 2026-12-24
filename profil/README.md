@@ -1,6 +1,6 @@
 # Profil Ovi: Instagram, Threads, TikTok
 
-Teks dan aset untuk merapikan profil @ovilliator, sesuai Brand Guideline Instagram Ovi v1.
+Teks dan aset untuk merapikan profil @ovilliator, sesuai Brand Guideline Instagram Ovi v1 dan Panduan Brand Ovilliator v2.
 Profil harus diubah manual di tiap aplikasi: Metricool tidak bisa mengedit foto profil atau bio.
 
 ## Foto profil
@@ -11,18 +11,20 @@ Pakai di ketiga platform.
 
 ## Bio
 
-Fase awal belum ada produk dan link affiliate, jadi bio belum menyebut affiliate.
-Tambahkan "🔗 Link = affiliate" begitu mulai promosi.
+Diperbarui 24 Des 2026: posting affiliate sudah terjadwal mulai 24 Des dan menulis "Link affiliate ada di bio",
+jadi bio sekarang memuat penanda affiliate dan **wajib ada link** (mis. SmartLinks Metricool) sebelum posting itu tayang.
+Istilah "teman online virtual" mengikuti Panduan Brand Ovilliator v2.
 
 ### Instagram (@ovilliator)
 
 Nama: `Ovi | Tips Belanja Pintar`
 
 ```
-Ovi, influencer virtual 🤖💖
-📊 Bandingin barang pakai data & Skor Ovi
+Ovi, teman online virtual 🤖💖
+📊 Bantu pilih barang pakai data
 💬 Selalu jujur soal kekurangan
-🛍️ Pintar milih, hemat mikir!
+🔗 Link = affiliate
+Pintar milih, hemat mikir
 ```
 
 ### TikTok (@ovilliator_id)
@@ -30,15 +32,15 @@ Ovi, influencer virtual 🤖💖
 Nama: `Ovi • Belanja Pintar`
 
 ```
-Ovi, influencer virtual 🤖
-Banding barang pakai data
-Pintar milih, hemat mikir!
+Ovi, teman online virtual 🤖
+Bantu pilih pakai data
+🔗 Link affiliate
 ```
 
 ### Threads (@ovilliator)
 
 ```
-Ovi, influencer virtual 🤖💖 Tiap hari ngobrolin: worth it, atau gak perlu beli? Selalu jujur soal kekurangan. Pintar milih, hemat mikir!
+Ovi, teman online virtual 🤖💖 Ngobrolin tiap hari: worth it, atau gak perlu beli? Jujur soal kekurangan. Link = affiliate. Pintar milih, hemat mikir!
 ```
 
 Semua di bawah batas karakter (Instagram dan Threads 150, TikTok 80).
@@ -47,15 +49,14 @@ Semua di bawah batas karakter (Instagram dan Threads 150, TikTok 80).
 
 - Pin 3 post: "Halo, Sobat Ovi!" (perkenalan), "Kok bisa Ovi kasih skor" (Skor Ovi), "Tanya Ovi".
 - Arsipkan post yang dobel: ada 3 "Tanya Ovi", 3 "3 pertanyaan", dan 3 "Skor Ovi".
-- Highlight: *Kenalan*, *Skor Ovi*, *Tanya Ovi*, *Gak Perlu Beli*, dengan palet pink dan sage.
-- Caption yang menulis "(AI)" atau "#OviAI" dan yang menyebut "link affiliate" di fase awal tidak sesuai guideline.
+- Highlight: *Kenalan*, *Skor Ovi*, *Tanya Ovi*, *Gak Perlu Beli*, dengan palet pink dan teal (v2).
+- Caption lama yang menulis "(AI)" atau "#OviAI" tidak perlu: cukup bio dan label AI platform.
 - Aktifkan label AI platform di setiap post.
-- TikTok masih 0 video: reels Instagram bisa dijadwalkan ulang ke TikTok lewat Metricool.
 
 ## Cover highlight
 
 Ada di folder `highlight/`, ukuran story 1080×1920 dengan ikon di tengah:
-`01-kenalan.png` (hati, pink), `02-skor-ovi.png` (bintang, sage),
-`03-tanya-ovi.png` (balon tanya, pink), `04-gak-perlu-beli.png` (tas dicoret, sage).
+`01-kenalan.png` (hati, pink), `02-skor-ovi.png` (bintang, teal),
+`03-tanya-ovi.png` (balon tanya, pink), `04-gak-perlu-beli.png` (tas dicoret, teal).
 `pratinjau.png` menunjukkan tampilannya di lingkaran highlight.
 Buat ulang dengan `python3 highlight/buat_cover.py`.

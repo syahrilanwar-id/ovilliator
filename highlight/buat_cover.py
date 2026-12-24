@@ -12,9 +12,9 @@ S = 3  # supersampling supaya garis halus
 W, H = 1080, 1920
 CX, CY = W // 2, H // 2
 
-PINK = "#DDAFAE"
-SAGE = "#88A7A2"
-CREAM = "#FFF8F3"
+PINK = "#FF8FB1"  # Panduan Brand v2
+SAGE = "#26A69A"  # Panduan Brand v2
+CREAM = "#FFF7F3"
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 
