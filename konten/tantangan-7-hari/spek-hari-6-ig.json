@@ -1,0 +1,29 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Tantangan Hari 6/7",
+   "title": "Berapa yang gak jadi kamu beli?",
+   "body": "Hari ini kita hitung. Bukan buat pamer, tapi biar kelihatan.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Tugas hari 6",
+   "title": "Jumlahkan harga barang yang batal",
+   "body": "Ambil dari keranjang yang kamu hapus dan catatan yang kamu coret. Tulis totalnya.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Angka ini belum jadi tabungan",
+   "body": "Uangnya baru benar-benar tersimpan kalau kamu pindahkan. Kalau mau, sisihkan sebagian hari ini.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Giliranmu",
+   "title": "Lebih besar dari dugaanmu?",
+   "body": "Komen LEBIH atau KURANG. Angka pastinya boleh dirahasiakan.",
+   "cta": "Simpan & ajak teman"
+  }
+ ]
+}

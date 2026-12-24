@@ -1,0 +1,29 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Tantangan Hari 5/7",
+   "title": "Buka lagi catatan \"tunggu besok\"",
+   "body": "Barang yang kamu tahan beberapa hari lalu, masih pengin?",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Tugas hari 5",
+   "title": "Kasih tanda di setiap barang",
+   "body": "Masih perlu: tulis budget dan kapan belinya.\nSudah gak pengin: coret.\nMasih ragu: tunggu sampai tantangan selesai.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Kalau masih perlu, beli aja",
+   "body": "Tantangan ini bukan larangan. Barang yang lolos ditunggu dan masih perlu, itu bukan checkout iseng.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Giliranmu",
+   "title": "Berapa yang kamu coret?",
+   "body": "Komen jumlahnya. Yang masih perlu boleh cerita juga, siapa tahu Ovi bisa bantu bandingkan pilihannya.",
+   "cta": "Simpan & ajak teman"
+  }
+ ]
+}

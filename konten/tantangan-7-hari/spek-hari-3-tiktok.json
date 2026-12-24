@@ -1,0 +1,29 @@
+{
+ "format": "tiktok",
+ "slides": [
+  {
+   "label": "Tantangan Hari 3/7",
+   "title": "Keranjangmu isinya rencana atau godaan?",
+   "body": "Hari ini kita beres-beres keranjang belanja.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Tugas hari 3",
+   "title": "Pilah isi keranjang jadi tiga",
+   "body": "Perlu dan direncanakan: simpan.\nMasih ragu: pindah ke catatan \"tunggu besok\".\nLupa kenapa dimasukkan: hapus.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Menghapus bukan berarti rugi",
+   "body": "Kalau minggu depan masih kepikiran, barangnya biasanya masih bisa dicari lagi.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Giliranmu",
+   "title": "Berapa barang yang kamu hapus?",
+   "body": "Tulis angkanya di komentar. Ovi gak punya keranjang, jadi ikut senang lihat punyamu rapi 😄",
+   "cta": "Simpan & ajak teman"
+  }
+ ]
+}

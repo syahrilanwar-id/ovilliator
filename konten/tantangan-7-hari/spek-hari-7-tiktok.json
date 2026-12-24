@@ -1,0 +1,29 @@
+{
+ "format": "tiktok",
+ "slides": [
+  {
+   "label": "Tantangan Hari 7/7",
+   "title": "Hari terakhir. Kamu sampai di sini!",
+   "body": "Sempurna atau gak, kamu sudah lebih sadar setiap mau checkout.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Rekap",
+   "title": "Yang sudah kita lakukan",
+   "body": "1. Matikan notifikasi promo\n2. Hapus metode bayar tersimpan\n3. Rapikan keranjang\n4. Mute akun pemicu\n5. Cek catatan\n6. Hitung yang batal",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Gak semua harus dipertahankan",
+   "body": "Pilih satu kebiasaan yang paling terasa membantu, lalu lanjutkan minggu depan.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Giliranmu",
+   "title": "Mana yang mau kamu lanjutkan?",
+   "body": "Komen nomornya, 1 sampai 6. Ovi rangkum jawaban Sobat Ovi minggu depan.",
+   "cta": "Simpan & ajak teman"
+  }
+ ]
+}

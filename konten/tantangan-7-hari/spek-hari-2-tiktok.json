@@ -1,0 +1,29 @@
+{
+ "format": "tiktok",
+ "slides": [
+  {
+   "label": "Tantangan Hari 2/7",
+   "title": "Bikin checkout sedikit lebih repot",
+   "body": "Satu langkah tambahan bisa jadi waktu untuk berpikir ulang.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Tugas hari 2",
+   "title": "Hapus kartu dan paylater yang tersimpan",
+   "body": "Di satu aplikasi belanja, hapus metode bayar yang tersimpan otomatis. Saat benar-benar perlu, kamu masih bisa memasukkannya lagi.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Ini cuma memberi jeda",
+   "body": "Belanja yang direncanakan tetap jalan. Bedanya cuma butuh semenit lebih lama.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Giliranmu",
+   "title": "Sudah kamu hapus?",
+   "body": "Komen HARI 2 kalau sudah. Kelewat kemarin? Mulai dari hari ini juga boleh.",
+   "cta": "Simpan & ajak teman"
+  }
+ ]
+}
