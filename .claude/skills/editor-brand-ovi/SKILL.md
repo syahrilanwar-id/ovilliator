@@ -39,7 +39,10 @@ Periksa semua butir, catat yang gagal beserta kutipan kalimatnya.
 4. Tidak mengaku manusia, tidak ada pengalaman fisik palsu.
 5. Tidak ada topik obat, suplemen, medis, atau keuangan/investasi dengan klaim.
 6. Tidak menulis "(AI)" atau `#OviAI` di caption (tidak perlu; pengungkapan lewat bio dan label).
-7. Kalau mengarahkan ke "link di bio", pastikan pemilik sudah memasang link di bio; kalau tidak tahu, tulis sebagai catatan untuk pemilik.
+7. **Aman dibaca semua umur.** Baca ulang sambil membayangkan komentator paling jahil: emoji, kata kerja, dan kata sifat yang digabung bisa terbaca bermakna ganda (contoh nyata: 🍆 + "sensasi pelan" + "remas cepat" pada squishy anak). Untuk produk anak, ganti dengan kata yang netral dan deskriptif.
+8. **Hubungan dengan merek diungkapkan apa adanya.** Kalau produk dari toko atau merek milik pemilik (bukan sekadar affiliate), "affiliate" saja tidak cukup jujur: tambahkan penanda seperti "produk dari toko tim Ovi" dan tanyakan pemilik bila ragu.
+9. Penanda affiliate sebaiknya sudah terlihat sebelum "selengkapnya" (sekitar 125 karakter pertama) atau di slide pertama; kalau belum, sarankan memindahkannya.
+10. Kalau mengarahkan ke "link di bio", pastikan pemilik sudah memasang link di bio; kalau tidak tahu, tulis sebagai catatan untuk pemilik.
 
 Pelanggaran butir D yang tidak bisa diperbaiki dengan suntingan kata membuat putusan GAGAL.
 
@@ -47,6 +50,8 @@ Pelanggaran butir D yang tidak bisa diperbaiki dengan suntingan kata membuat put
 1. Rasio affiliate di platform itu pada minggu itu tetap ≤ 30% setelah konten ini ditambahkan.
 2. Topik yang sama tidak tayang dalam 14 hari terakhir atau berikutnya.
 3. Jam tayang tidak bertabrakan dengan posting lain di platform yang sama.
+4. Cek status posting yang sedang dinilai dan posting di sekitarnya: yang `draft: false` atau `autoPublish: true` akan tayang sendiri. Kalau posting yang sedang direview sudah begitu, tulis di baris pertama laporan, karena pemilik mengira masih bisa menyetujui padahal posting itu tayang otomatis.
+5. Konten promosi tidak bertabrakan dengan pesan lain yang sedang berjalan (misalnya affiliate di tengah tantangan "tanpa checkout iseng").
 
 Butir E yang gagal tidak otomatis membuat GAGAL, tapi wajib dilaporkan ke pemilik dengan usulan (geser tanggal, ganti topik).
 

@@ -16,6 +16,7 @@ Ambil jadwal Metricool brand `9158911` untuk 14 hari ke belakang dan 14 hari ke 
 - **Jangan mengulang topik** yang sudah tayang atau terjadwal dalam 14 hari. "3 Pertanyaan Ovi" pernah muncul 4 kali dalam 3 minggu dan itu membuat akun terasa monoton.
 - **Isi hari yang kosong** dulu sebelum menambah di hari yang sudah penuh. Ritme targetnya 3 posting per hari di semua platform.
 - **Jaga rasio 70:30.** Hitung posting affiliate per platform di minggu yang sama; kalau sudah 30%, buat konten nilai.
+- **Perhatikan posting yang tayang otomatis.** Posting `draft: false` di jadwal akan tayang tanpa persetujuan lagi; kalau ada yang bertabrakan dengan rencanamu (topik sama, promo di tengah tantangan), laporkan ke pemilik, jangan mengubahnya sendiri.
 - **Tepati janji ke audiens.** Kalau ada posting yang mengumumkan tantangan, seri, atau "nanti Ovi bandingkan", buat lanjutannya.
 
 ### 2. Tentukan pilar dan format
@@ -34,6 +35,7 @@ Pilih satu pilar (lihat referensi) dan format yang cocok untuk platformnya:
 - **Ajakan**: satu pertanyaan ringan yang mudah dijawab di komentar ("Kamu tim mana?").
 - **Hashtag**: 3–5, selalu `#SobatOvi`, ditambah `#affiliate` di depan bila promosi.
 - Bila ada produk: **semua angka (harga per varian, ukuran, umur, bahan) harus dari halaman produk atau data pemilik**, dengan tanggal cek. Jangan menulis "mulai dari" tanpa harga per varian. Lalu jalankan skill `pemeriksa-produk-ovi` sebelum lanjut.
+- Baca ulang caption dan kartu dengan mata komentator jahil: hindari gabungan emoji dan kata yang bisa bermakna ganda, terutama untuk produk anak.
 - Ovi tidak pernah memakai, mencoba, atau merasakan produk. Tulis dari data: "Saat aku cek halaman produknya…", bukan "Aku suka teksturnya…".
 
 ### 4. Buat visual

@@ -34,7 +34,8 @@ Periksa khusus:
 7. **Pengalaman fisik palsu**: kalimat seperti "aku sudah coba" atau "teksturnya lembut banget" ditandai GAGAL, karena Ovi tidak punya tubuh.
 8. **Kategori terlarang**: obat, suplemen, perawatan medis, keuangan/investasi, produk ilegal, palsu/KW, atau yang dilarang platform. Kalau produk masuk kategori ini, putusannya GAGAL apa pun isinya.
 9. **Link affiliate**: link di draf mengarah ke produk yang sama dengan yang dibahas, dan ada penanda affiliate di dekatnya.
-10. **Angka hitungan** (kuis hemat, harga per ml, cashback): hitung ulang sendiri dan tulis hitungannya di catatan.
+10. **Angka hitungan** (kuis hemat, harga per ml, cashback): hitung ulang sendiri dan tulis hitungannya di catatan. Lalu cari syarat tersembunyi yang bisa membalik jawaban: cashback biasanya berupa koin, cair belakangan, dan punya batas maksimal; voucher punya minimum belanja; "lebih murah" bisa berarti harga total atau harga per satuan. Kalau jawabannya hanya benar dengan syarat, minta syaratnya ditulis di soal ("cashback cair penuh, tanpa batas", "lebih hemat per ml") supaya penonton yang menjawab lain tidak bisa disalahkan.
+11. **Hubungan dengan merek.** Kalau ada tanda produk berasal dari toko atau merek milik pemilik (dokumen internal, dashboard toko, pedoman "tim <merek>"), catat dan teruskan ke editor: pengungkapannya harus lebih dari sekadar "affiliate".
 
 ## Aturan perbaikan
 - Anda boleh mengganti angka atau fakta yang salah dengan nilai dari sumber, dan menambahkan tanggal cek atau kalimat pertentangan yang wajib.
