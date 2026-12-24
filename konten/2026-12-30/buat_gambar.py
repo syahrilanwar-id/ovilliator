@@ -9,18 +9,24 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = Path(__file__).parent
 AVATAR = HERE.parent.parent / "profil" / "ovi-foto-profil-1080.jpg"
 
-PINK = "#DDAFAE"
-PINK_DARK = "#B97C7E"
-SAGE = "#88A7A2"
-SAGE_DARK = "#4F6F6A"
-CREAM = "#FFF8F3"
-INK = "#3A3A3A"
-BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+# Palet dan font dari Panduan Brand Ovilliator v2
+PINK = "#FF8FB1"
+PINK_DARK = "#D8437D"
+SAGE = "#26A69A"
+SAGE_DARK = "#00796B"
+CREAM = "#FFF7F3"
+INK = "#1E3C46"
+MUTED = "#8FA9B0"
+FONTS = Path(__file__).resolve().parent.parent.parent / "aset" / "font"
+BOLD = str(FONTS / "Poppins-Bold.ttf")
+REG = str(FONTS / "Nunito-wght.ttf")
 
 
-def font(path, size):
-    return ImageFont.truetype(path, size)
+def font(path, size, weight=400):
+    f = ImageFont.truetype(path, size)
+    if path == REG:
+        f.set_variation_by_axes([weight])
+    return f
 
 
 def wrap(d, text, f, width):
@@ -50,39 +56,39 @@ def card(path, w, h, label, title, body="", accent=SAGE, page=None, footer_cta=N
     d = ImageDraw.Draw(im)
     m = 90
     # pita atas
-    d.rectangle([0, 0, w, 24], fill=accent)
+    d.rectangle([0, 0, w, 24], fill=PINK if accent == PINK_DARK else SAGE)
     # kepala: avatar + nama
     av, mk = avatar(120)
     im.paste(av, (m, 80), mk)
     d.text((m + 150, 100), "Ovi", font=font(BOLD, 44), fill=INK)
-    d.text((m + 150, 155), "@ovilliator", font=font(REG, 32), fill="#7A7A7A")
+    d.text((m + 150, 155), "@ovilliator", font=font(REG, 32), fill=MUTED)
     if page:
-        d.text((w - m, 125), page, font=font(REG, 32), fill="#9A9A9A", anchor="rm")
+        d.text((w - m, 125), page, font=font(REG, 32), fill=MUTED, anchor="rm")
     # label pil
     y = 300 if h <= 1350 else 640
     fl = font(BOLD, 34)
     lw = d.textlength(label, font=fl)
     d.rounded_rectangle([m, y, m + lw + 60, y + 66], radius=33, fill=accent)
-    d.text((m + 30, y + 33), label, font=fl, fill=CREAM, anchor="lm")
+    d.text((m + 30, y + 35), label, font=fl, fill="white", anchor="lm")
     y += 120
     # judul
     ft = font(BOLD, 72 if h <= 1350 else 88)
     for line in wrap(d, title, ft, w - 2 * m):
-        d.text((m, y), line, font=ft, fill=INK)
+        d.text((m, y), line, font=ft, fill=PINK_DARK)
         y += 90 if h <= 1350 else 108
     y += 40
     # isi
     if body:
         fb = font(REG, 44 if h <= 1350 else 52)
         for line in wrap(d, body, fb, w - 2 * m):
-            d.text((m, y), line, font=fb, fill="#4A4A4A")
+            d.text((m, y), line, font=fb, fill=INK)
             y += 62 if h <= 1350 else 72
     # kaki
     fy = h - 150
     if footer_cta:
-        d.text((m, fy - 70), footer_cta, font=font(BOLD, 36), fill=accent)
+        d.text((m, fy - 70), footer_cta, font=font(REG, 38, 700), fill=accent)
     d.line([m, fy, w - m, fy], fill="#E6DCD5", width=3)
-    d.text((m, fy + 45), "Pintar milih, hemat mikir", font=font(REG, 32), fill="#8A8A8A")
+    d.text((m, fy + 45), "Pintar milih, hemat mikir", font=font(REG, 32), fill=MUTED)
     im.save(path, quality=92)
 
 
