@@ -99,11 +99,16 @@ def card(slide, fmt, accent, page, avatar_path):
             d.text((m, y), line, font=fb, fill=INK)
             y += 72 if tall else 62
     fy = h - 150
+    cta_top = fy
     if slide.get("cta"):
-        d.text((m, fy - 70), slide["cta"], font=font(REG, 38, 700), fill=accent)
+        fc = font(REG, 38, 700)
+        cl = wrap(d, slide["cta"], fc, w - 2 * m)
+        cta_top = fy - 70 - 52 * (len(cl) - 1)
+        for i, line in enumerate(cl):
+            d.text((m, cta_top + 52 * i), line, font=fc, fill=accent)
     d.line([m, fy, w - m, fy], fill="#E6DCD5", width=3)
     d.text((m, fy + 45), "Pintar milih, hemat mikir", font=font(REG, 32), fill=MUTED)
-    if y > fy - 90:
+    if y > min(fy, cta_top) - 30:
         print(f"PERINGATAN: teks slide '{slide['title'][:30]}' terlalu panjang dan menabrak bagian bawah. Persingkat.")
     return im
 

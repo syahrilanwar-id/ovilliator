@@ -1,0 +1,10 @@
+{
+  "format": "ig",
+  "slides": [
+    {"label": "Tantangan Hari 1/7", "title": "7 hari tanpa checkout iseng, mulai hari ini", "body": "Bukan berhenti belanja. Yang ditahan cuma barang yang tiba-tiba pengin.", "cta": "Geser >"},
+    {"label": "Aturan main", "title": "Yang perlu, tetap dibeli", "body": "Makan, kebutuhan rumah, sekolah, kerja: beli seperti biasa.\nYang ditahan: barang yang nggak ada di rencana.", "cta": "Geser >"},
+    {"label": "Tugas hari 1", "title": "Matikan notifikasi promo satu aplikasi", "body": "Pilih satu aplikasi belanja dulu. Makin sedikit notifikasi flash sale, makin sedikit alasan buka keranjang.", "cta": "Geser >"},
+    {"label": "Kalau tetap pengin", "title": "Catat dulu, tunggu besok", "body": "Tulis nama barang dan harganya di notes. Besok masih pengin? Baru pertimbangkan lagi, dengan kepala dingin.", "cta": "Geser >"},
+    {"label": "Jujurnya Ovi", "title": "Kelewat sehari? Lanjut besok", "body": "Ini bukan lomba. Komen IKUT dan tulis aplikasi mana yang notifikasinya kamu matikan hari ini.", "cta": "Simpan & ajak teman"}
+  ]
+}
