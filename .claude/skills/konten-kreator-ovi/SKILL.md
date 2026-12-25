@@ -63,3 +63,10 @@ Pemilik menyetujui per item. Jangan mengubah draft menjadi terjadwal, jangan men
 
 ## Laporan ke pemilik
 Akhiri dengan tabel: jam (WIB), platform, pilar, isi singkat, link draft Metricool (`plannerUrl`). Sebutkan juga celah jadwal atau rasio yang belum tertutup, dan keputusan apa yang perlu dari pemilik.
+
+## Video pendek bergerak (YouTube Shorts, Reels, TikTok)
+`python3 scripts/buat_short.py spek.json --avatar profil/ovi-foto-profil-1080.jpg --out konten/<tanggal>/short-<topik>.mp4`
+memakai spek yang sama dengan `buat_kartu.py` (opsional `"detik_per_slide"`, bawaan 3,5). Hasilnya MP4 1080x1920 tanpa audio:
+label membesar, judul naik per baris, isi memudar masuk, CTA berdenyut, transisi dorong antar slide, garis progres.
+Untuk video, jangan pakai CTA "Geser >": isi CTA hanya di slide terakhir (mis. "Komen IKUT", "Follow buat tips berikutnya").
+Hook harus terbaca dalam 1 detik pertama. Cek beberapa frame dengan ffmpeg sebelum diunggah.
