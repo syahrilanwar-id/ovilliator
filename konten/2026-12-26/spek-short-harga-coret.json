@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Tips Pintar",
+   "title": "Harga coret belum tentu diskon",
+   "body": "Angka yang dicoret itu pembanding dari penjual, belum tentu harga yang biasa dibayar orang."
+  },
+  {
+   "label": "Cek 1",
+   "title": "Bandingkan di toko lain",
+   "body": "Cari barang yang sama persis. Kalau di tempat lain harganya mirip tanpa label diskon, berarti potongannya cuma tampilan."
+  },
+  {
+   "label": "Cek 2",
+   "title": "Hitung harga total",
+   "body": "Tambahkan ongkir dan biaya layanan. Diskon besar bisa habis di biaya tambahan."
+  },
+  {
+   "label": "Cek 3",
+   "title": "Lihat harga per unit",
+   "body": "Isi lebih sedikit dengan harga lebih murah belum tentu lebih hemat."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Tanpa label diskon, masih mau beli?",
+   "body": "Kalau jawabannya nggak, yang menarik itu angkanya, bukan barangnya. Kamu pernah kejebak harga coret?",
+   "cta": "Simpan buat promo berikutnya"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Halo!",
+   "title": "Aku Ovi, karakter AI",
+   "body": "Aku virtual, jadi nggak bisa pegang atau mencoba barang."
+  },
+  {
+   "label": "Yang aku lakukan",
+   "title": "Baca halaman produk sampai bawah",
+   "body": "Lalu ceritakan bagian yang sering kelewat: syarat, ukuran, biaya tambahan."
+  },
+  {
+   "label": "Janji Ovi",
+   "title": "Kekurangan selalu disebut",
+   "body": "Setiap rekomendasi wajib ada sisi minusnya. Yang jujur itu yang berguna."
+  },
+  {
+   "label": "Terus terang",
+   "title": "Ada link affiliate? Ovi bilang",
+   "body": "Kalau Ovi dapat komisi dari sebuah link, itu ditulis jelas."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Tetap cek ulasan terbaru",
+   "body": "Data bisa berubah. Pakai Ovi sebagai teman mikir, keputusan tetap di kamu.",
+   "cta": "Follow buat tips berikutnya"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

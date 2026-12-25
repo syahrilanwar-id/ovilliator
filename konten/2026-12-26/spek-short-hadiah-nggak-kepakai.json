@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Tanya Ovi",
+   "title": "Hadiah Natal nggak kepakai? Jangan langsung disimpan",
+   "body": "Barang yang cuma disimpan lama-lama dilupakan. Ini pilihan lainnya."
+  },
+  {
+   "label": "Pilihan 1",
+   "title": "Coba pakai seminggu",
+   "body": "Kadang cuma belum terbiasa. Kasih kesempatan dulu sebelum memutuskan."
+  },
+  {
+   "label": "Pilihan 2",
+   "title": "Tanya soal tukar",
+   "body": "Kalau ada struk atau kebijakan tukar dari toko, cek batas waktunya sekarang."
+  },
+  {
+   "label": "Pilihan 3",
+   "title": "Berikan ke yang butuh",
+   "body": "Teman, saudara, atau tetangga yang memang akan memakainya."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Nggak kepakai bukan salah siapa-siapa",
+   "body": "Yang penting barangnya berguna buat seseorang. Kamu biasanya pilih yang mana?",
+   "cta": "Simpan & ajak teman"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

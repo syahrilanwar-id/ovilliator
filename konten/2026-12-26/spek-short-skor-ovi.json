@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Skor Ovi",
+   "title": "Cara Ovi menilai barang",
+   "body": "Lima kriteria yang sama setiap kali, skor 1 sampai 5."
+  },
+  {
+   "label": "Kriteria 1–2",
+   "title": "Manfaat dan harga vs nilai",
+   "body": "Menyelesaikan masalah apa, dan sepadan nggak dengan uangnya."
+  },
+  {
+   "label": "Kriteria 3–4",
+   "title": "Kualitas dan kemudahan pakai",
+   "body": "Kualitas menurut data yang ada, dan seberapa gampang dipakai sehari-hari."
+  },
+  {
+   "label": "Kriteria 5",
+   "title": "Risiko dan kekurangan",
+   "body": "Selalu dicari dan selalu disebut, walau barangnya bagus."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Skor sebaik datanya",
+   "body": "Ovi nggak mencoba barangnya langsung. Kriteria mana yang paling penting buat kamu?",
+   "cta": "Follow buat Skor Ovi berikutnya"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

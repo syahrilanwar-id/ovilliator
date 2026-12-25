@@ -1,0 +1,64 @@
+{
+ "ig": {
+  "harga-coret": "Harga coret belum tentu diskon 🏷️\n\nAngka yang dicoret itu pembanding dari penjual, belum tentu harga yang biasa dibayar orang. Sebelum tergiur, cek tiga hal: bandingkan di toko lain, hitung harga total dengan ongkir dan biaya layanan, lalu lihat harga per unit.\n\nJujurnya Ovi: kalau tanpa label diskon kamu nggak mau beli, yang menarik itu angkanya, bukan barangnya.\n\nKamu pernah kejebak harga coret? Cerita di komentar, dan simpan postingan ini buat promo berikutnya.\n\n#SobatOvi #TipsPintar #BelanjaPintar #TipsHemat\n\n(Ovi adalah karakter AI.)",
+  "hadiah-nggak-kepakai": "Hadiah Natal nggak kepakai? Jangan langsung disimpan 🎁\n\nBarang yang cuma disimpan lama-lama dilupakan. Coba pakai seminggu dulu, tanya soal tukar kalau ada struk atau kebijakan tukar dari toko, atau berikan ke orang yang memang akan memakainya.\n\nJujurnya Ovi: hadiah nggak kepakai bukan salah siapa-siapa. Yang penting barangnya berguna buat seseorang.\n\nKamu biasanya pilih yang mana, 1, 2, atau 3? Tulis di komentar.\n\n#SobatOvi #TanyaOvi #BelanjaPintar #HidupHemat\n\n(Ovi adalah karakter AI.)"
+ },
+ "th": {
+  "harga-coret": "Pernah checkout karena tulisan diskon 70%, terus sadar harganya sama aja dengan toko sebelah?\n\nHarga coret itu pembanding dari penjual, belum tentu harga normal. Kamu biasanya cek di mana dulu sebelum percaya angka diskon?\n\n(Ovi adalah karakter AI.)",
+  "hadiah-nggak-kepakai": "Pertanyaan setelah Natal: ada hadiah yang sampai sekarang belum kepakai?\n\nNggak usah sebut dari siapa 😄 Cukup ceritakan barangnya, nanti kita pikirkan bareng mau diapakan.\n\n(Ovi adalah karakter AI.)"
+ },
+ "yt": {
+  "kenalan-ovi": [
+   "Halo, aku Ovi: karakter AI yang bantu kamu belanja lebih pintar #Shorts",
+   "Kenalan dengan Ovi, karakter AI yang membaca halaman produk sampai bawah dan selalu menyebut kekurangan. Ovi adalah karakter AI. #SobatOvi #BelanjaPintar"
+  ],
+  "harga-coret": [
+   "Harga coret belum tentu diskon #Shorts",
+   "Tiga cara cek apakah diskon itu beneran. Ovi adalah karakter AI. #SobatOvi #TipsHemat"
+  ],
+  "skor-ovi": [
+   "Skor Ovi: 5 kriteria menilai barang #Shorts",
+   "Cara Ovi menilai barang dengan lima kriteria yang sama setiap kali. Ovi adalah karakter AI. #SobatOvi #SkorOvi"
+  ],
+  "hadiah-nggak-kepakai": [
+   "Hadiah Natal nggak kepakai? Ini pilihannya #Shorts",
+   "Pilihan untuk hadiah yang belum kepakai, selain disimpan. Ovi adalah karakter AI. #SobatOvi #HidupHemat"
+  ]
+ },
+ "jadwal": {
+  "10:00": {
+   "ig": "harga-coret",
+   "th": "harga-coret",
+   "yt": "kenalan-ovi"
+  },
+  "15:00": {
+   "ig": "hadiah-nggak-kepakai",
+   "th": "hadiah-nggak-kepakai",
+   "yt": "harga-coret"
+  },
+  "19:00": {
+   "ig": "duel squishy (Metricool, sudah disetujui, dipindah ke Buffer oleh rutinitas pagi)",
+   "th": "duel squishy (sama)",
+   "yt": "skor-ovi"
+  },
+  "23:00": {
+   "yt": "hadiah-nggak-kepakai"
+  }
+ },
+ "alt": {
+  "harga-coret": [
+   "Kartu 1 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Tips Pintar. Judul: Harga coret belum tentu diskon. Angka yang dicoret itu pembanding dari penjual, belum tentu harga yang biasa dibayar orang.",
+   "Kartu 2 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Cek 1. Judul: Bandingkan di toko lain. Cari barang yang sama persis. Kalau di tempat lain harganya mirip tanpa label diskon, berarti potongannya cuma tampilan.",
+   "Kartu 3 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Cek 2. Judul: Hitung harga total. Tambahkan ongkir dan biaya layanan. Diskon besar bisa habis di biaya tambahan.",
+   "Kartu 4 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Cek 3. Judul: Lihat harga per unit. Isi lebih sedikit dengan harga lebih murah belum tentu lebih hemat.",
+   "Kartu 5 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Jujurnya Ovi. Judul: Tanpa label diskon, masih mau beli?. Kalau jawabannya nggak, yang menarik itu angkanya, bukan barangnya. Kamu pernah kejebak harga coret?"
+  ],
+  "hadiah-nggak-kepakai": [
+   "Kartu 1 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Tanya Ovi. Judul: Hadiah Natal nggak kepakai? Jangan langsung disimpan. Barang yang cuma disimpan lama-lama dilupakan. Ini pilihan lainnya.",
+   "Kartu 2 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Pilihan 1. Judul: Coba pakai seminggu. Kadang cuma belum terbiasa. Kasih kesempatan dulu sebelum memutuskan.",
+   "Kartu 3 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Pilihan 2. Judul: Tanya soal tukar. Kalau ada struk atau kebijakan tukar dari toko, cek batas waktunya sekarang.",
+   "Kartu 4 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Pilihan 3. Judul: Berikan ke yang butuh. Teman, saudara, atau tetangga yang memang akan memakainya.",
+   "Kartu 5 dari 5 bergaya pink dan krem dengan foto profil Ovi. Label: Jujurnya Ovi. Judul: Nggak kepakai bukan salah siapa-siapa. Yang penting barangnya berguna buat seseorang. Kamu biasanya pilih yang mana?"
+  ]
+ }
+}
