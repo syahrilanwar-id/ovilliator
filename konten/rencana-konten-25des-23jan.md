@@ -4,7 +4,19 @@ Tujuan: dari 2 followers menjadi 100 (IG) dan 200 (TikTok), rata-rata 100 tayang
 Aturan: 3 posting per hari tanpa hari kosong, affiliate maksimal 1 per platform setiap 3 hari (≤30%),
 semua lewat 3 pemeriksa (konten kreator → pemeriksa produk → editor brand) lalu disetujui pemilik.
 
-## Jam dan alat
+## Pembagian harian terbaru (keputusan pemilik 25 Des, berlaku mulai 26 Des)
+| Platform | Posting per hari | Jam (WIB) | Alat |
+|---|---|---|---|
+| Instagram | 3 | 10.00, 15.00, 19.00 | Buffer |
+| Threads | 3 | 10.00, 15.00, 19.00 | Buffer |
+| YouTube Shorts | 4 | 10.00, 15.00, 19.00, 23.00 | Buffer |
+| TikTok | tetap | 19.30 | Metricool |
+
+Rutinitas pagi otomatis pukul 06.36 WIB: evaluasi singkat, pindahkan posting yang sudah disetujui ke Buffer,
+buat draft untuk slot lain hari itu, lalu kirim ringkasan sebelum 08.00 untuk disetujui pemilik.
+Tabel mingguan di bawah tetap jadi daftar topik utama (slot 19.00); slot 10.00 dan 15.00 diisi topik pendukung.
+
+## Jam dan alat (rencana awal, digantikan tabel di atas)
 | Platform | Jam (WIB) | Alat | Format utama |
 |---|---|---|---|
 | TikTok | 19.30 | Metricool | video "jebakan"/kuis, carousel foto 9:16 |
