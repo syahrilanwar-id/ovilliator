@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Mulai besok",
+   "title": "7 hari tanpa checkout iseng",
+   "body": "1–7 Januari. Bukan berhenti belanja, cuma menahan yang tiba-tiba pengin."
+  },
+  {
+   "label": "Aturan 1",
+   "title": "Kebutuhan tetap dibeli",
+   "body": "Makan, rumah, sekolah, kerja: beli seperti biasa."
+  },
+  {
+   "label": "Aturan 2",
+   "title": "Yang nggak direncanakan, catat dulu",
+   "body": "Tulis nama dan harganya. Tunggu besok sebelum memutuskan."
+  },
+  {
+   "label": "Aturan 3",
+   "title": "Satu tugas kecil tiap hari",
+   "body": "Ovi kasih tugasnya setiap hari di Instagram, Threads, dan TikTok. Lima menit cukup."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Kelewat sehari? Lanjut besoknya",
+   "body": "Ini bukan lomba. Komen IKUT kalau kamu mau mulai bareng besok.",
+   "cta": "Simpan & ajak teman"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

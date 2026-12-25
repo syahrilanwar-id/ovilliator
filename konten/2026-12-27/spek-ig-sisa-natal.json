@@ -1,0 +1,35 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Tanya Ovi",
+   "title": "Sisa uang atau voucher Natal, mau dipakai buat apa?",
+   "body": "Sebelum habis buat checkout iseng, pilah dulu bareng Ovi.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Cek dulu",
+   "title": "Voucher punya batas waktu dan syarat",
+   "body": "Lihat tanggal kedaluwarsa dan minimal belanjanya. Voucher yang bikin belanja lebih banyak itu bukan hemat.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Pilihan 1",
+   "title": "Tutup kebutuhan yang sudah direncanakan",
+   "body": "Barang yang sudah ada di daftar sebelum Natal. Bukan yang baru muncul karena ada voucher.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Pilihan 2",
+   "title": "Tahan untuk awal bulan",
+   "body": "Uang yang ditahan sekarang bisa jadi napas buat tagihan Januari.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Nggak dipakai juga nggak apa-apa",
+   "body": "Voucher hangus lebih murah daripada barang yang nggak kepakai. Kamu pilih 1 atau 2? Tulis di komentar.",
+   "cta": "Simpan buat nanti"
+  }
+ ]
+}

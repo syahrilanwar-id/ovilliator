@@ -1,0 +1,35 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Hitung Bareng",
+   "title": "Langganan kecil, setahun jadi berapa?",
+   "body": "Yang kecil per hari sering nggak terasa. Yuk hitung pakai rumus sederhana.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Kalau bulanan",
+   "title": "Harga per bulan × 12",
+   "body": "Contoh: Rp15.000 per bulan × 12 = Rp180.000 setahun. Ganti dengan angka langgananmu sendiri.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Kalau harian",
+   "title": "Harga per hari × 365",
+   "body": "Contoh: Rp3.000 per hari × 365 = Rp1.095.000 setahun. Ini angka contoh, bukan harga layanan tertentu.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Cek sekarang",
+   "title": "Buka daftar langganan di HP",
+   "body": "Cek menu langganan di Google Play atau App Store, plus tagihan otomatis di e-wallet dan rekening.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Masih dipakai, lanjut. Lupa, stop.",
+   "body": "Bukan berhenti semua langganan. Cuma memastikan yang dibayar memang dipakai. Langganan apa yang terakhir kamu batalkan?",
+   "cta": "Simpan & cek malam ini"
+  }
+ ]
+}
