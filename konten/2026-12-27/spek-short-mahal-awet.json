@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Mitos Belanja",
+   "title": "Barang mahal pasti awet?",
+   "body": "Belum tentu. Harga tinggi bisa karena merek, desain, atau iklan. Cek tiga hal ini dulu."
+  },
+  {
+   "label": "Cek 1",
+   "title": "Garansinya berapa lama?",
+   "body": "Penjual yang yakin barangnya awet biasanya berani kasih garansi. Baca juga syaratnya."
+  },
+  {
+   "label": "Cek 2",
+   "title": "Baca ulasan pemakaian lama",
+   "body": "Cari ulasan yang ditulis setelah dipakai berbulan-bulan, bukan cuma saat barang baru datang."
+  },
+  {
+   "label": "Cek 3",
+   "title": "Lihat bahan dan spesifikasi",
+   "body": "Bandingkan bahan dan spesifikasinya dengan pilihan lain, jangan cuma harganya."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Mahal boleh, asal tahu alasannya",
+   "body": "Kalau alasannya jelas dan barangnya bakal sering dipakai, nggak masalah. Kamu pernah kecewa sama barang mahal?",
+   "cta": "Follow buat mitos berikutnya"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

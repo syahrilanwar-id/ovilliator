@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Tips Pintar",
+   "title": "Daftar belanja yang beneran dipatuhi",
+   "body": "Bikin daftar itu gampang. Yang susah, belanja sesuai daftar. Tiga cara ini bisa bantu."
+  },
+  {
+   "label": "Cara 1",
+   "title": "Cek stok di rumah dulu",
+   "body": "Buka lemari dan kulkas sebelum menulis. Biar nggak beli barang yang ternyata masih ada."
+  },
+  {
+   "label": "Cara 2",
+   "title": "Tulis jumlahnya, bukan cuma namanya",
+   "body": "\"Sabun 2\" lebih jelas daripada \"sabun\". Jumlah yang jelas bikin kamu nggak ambil lebih."
+  },
+  {
+   "label": "Cara 3",
+   "title": "Yang di luar daftar, tunda dulu",
+   "body": "Lihat barang menarik? Catat di bagian bawah. Kalau minggu depan masih perlu, baru masuk daftar."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Daftar bukan buat menyiksa diri",
+   "body": "Sesekali keluar daftar itu wajar. Yang penting kamu tahu kapan dan kenapa. Kamu tim daftar di HP atau di kertas?",
+   "cta": "Follow buat tips berikutnya"
+  }
+ ],
+ "detik_per_slide": 3.5
+}

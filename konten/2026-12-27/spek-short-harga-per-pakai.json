@@ -1,0 +1,31 @@
+{
+ "slides": [
+  {
+   "label": "Hitung Bareng",
+   "title": "Mahal atau murah? Hitung per pemakaian",
+   "body": "Harga di label belum cerita semuanya. Coba bagi dengan berapa kali barangnya bakal dipakai."
+  },
+  {
+   "label": "Rumusnya",
+   "title": "Harga ÷ jumlah pemakaian",
+   "body": "Hasilnya harga sekali pakai. Makin sering dipakai, makin kecil angkanya."
+  },
+  {
+   "label": "Contoh A",
+   "title": "Rp200.000, dipakai 100 kali",
+   "body": "Rp200.000 ÷ 100 = Rp2.000 sekali pakai. Ini angka contoh, ganti dengan barangmu sendiri."
+  },
+  {
+   "label": "Contoh B",
+   "title": "Rp100.000, dipakai 5 kali",
+   "body": "Rp100.000 ÷ 5 = Rp20.000 sekali pakai. Harganya lebih murah, tapi per pemakaian jadi lebih mahal."
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Tebak jujur: bakal dipakai berapa kali?",
+   "body": "Kalau jawabannya cuma sekali dua kali, mungkin pinjam atau sewa lebih masuk akal. Barang apa yang mau kamu hitung?",
+   "cta": "Follow buat tips berikutnya"
+  }
+ ],
+ "detik_per_slide": 3.5
+}
