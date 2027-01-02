@@ -59,7 +59,7 @@ Jalankan skill `editor-brand-ovi` pada draf. Hanya yang LULUS yang masuk Metrico
 - TikTok: `tiktokData` dengan `title`, `privacyOption: PUBLIC_TO_EVERYONE`, `isAigc: true`, `commercialContentThirdParty: true` bila konten affiliate.
 - Threads: link affiliate di `descendants`, bukan di posting utama.
 
-Pemilik menyetujui per item. Jangan mengubah draft menjadi terjadwal, jangan menayangkan, dan jangan menyunting posting buatan orang lain tanpa persetujuan eksplisit untuk item itu: Ovi adalah akun publik dan setiap posting atas nama pemilik.
+Keputusan pemilik (26 Des 2026): konten Ovilliator tidak perlu izin per item. Yang lolos tiga pemeriksa (konten kreator, pemeriksa produk, editor brand) langsung dijadwalkan lewat Metricool. Jangan menyunting atau menghapus posting buatan orang lain tanpa izin pemilik.
 
 ## Laporan ke pemilik
 Akhiri dengan tabel: jam (WIB), platform, pilar, isi singkat, link draft Metricool (`plannerUrl`). Sebutkan juga celah jadwal atau rasio yang belum tertutup, dan keputusan apa yang perlu dari pemilik.
@@ -70,3 +70,13 @@ memakai spek yang sama dengan `buat_kartu.py` (opsional `"detik_per_slide"`, baw
 label membesar, judul naik per baris, isi memudar masuk, CTA berdenyut, transisi dorong antar slide, garis progres.
 Untuk video, jangan pakai CTA "Geser >": isi CTA hanya di slide terakhir (mis. "Komen IKUT", "Follow buat tips berikutnya").
 Hook harus terbaca dalam 1 detik pertama. Cek beberapa frame dengan ffmpeg sebelum diunggah.
+
+## Animasi motion dengan karakter Ovi ("Ovi ngobrol")
+`python3 scripts/buat_short_ovi.py spek.json --avatar profil/ovi-foto-profil-1080.jpg --out konten/<tanggal>/short-ovi-<topik>.mp4`
+Spek: `{"label", "judul", "baris": [satu gelembung per item], "penutup", "aksen": "pink"|"teal", "detik_per_baris"}`.
+Foto asli Ovi masuk memantul, melayang, dan bergoyang saat "bicara"; gelembung obrolan muncul kata per kata dan
+menumpuk, gelembung lama naik lalu memudar; pil penutup berdenyut. Foto hanya dipotong lingkaran dan digeser/diputar
+sedikit, tidak digenerate ulang. Emoji tidak didukung font, jadi dibuang otomatis. Cocok untuk kuis (A/B/C/D), tips
+berurutan, dan "Tanya Ovi". Variasikan dengan `buat_short.py` (gaya kartu) dan animasi checklist Picsart supaya satu hari
+tidak memakai gaya yang sama di semua slot.
+
