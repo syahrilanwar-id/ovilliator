@@ -1,6 +1,8 @@
 # Jadwal terpasang 26–31 Des 2026 (WIB)
 
 Konten Ovilliator dijadwalkan langsung, tanpa menunggu izin pemilik (keputusan pemilik 26 Des).
+
+> Sejak 2 Jan 2027 semua platform Ovi lewat Metricool; Buffer tidak dipakai lagi untuk Ovi.
 YouTube semuanya lewat Metricool: batas harian Buffer ikut menghitung upload Metricool, dan Short 26 Des 19.00 di Buffer gagal karena itu.
 
 | Tgl | Jam | Platform | Konten | Alat |

@@ -70,7 +70,7 @@ Tidak perlu menulis "(AI)" atau `#OviAI` di caption: pengungkapan cukup lewat bi
 - Musik, gambar, video tanpa lisensi; meniru kreator atau tokoh lain.
 
 ## Ritme dan persetujuan (keputusan pemilik, berlaku sejak Jan 2027)
-- Harian (WIB): Instagram 10.00/15.00/19.00 dan Threads 10.00/15.00/19.00 lewat Buffer; YouTube Shorts 10.00/15.00/19.00/23.00 dan TikTok 19.30 lewat Metricool. Jangan pakai Buffer untuk YouTube.
+- Harian (WIB): Instagram 10.00/15.00/19.00, Threads 10.00/15.00/19.00, YouTube Shorts 10.00/15.00/19.00/23.00, dan TikTok 19.30, **semuanya lewat Metricool** (keputusan pemilik 2 Jan 2027). Buffer tidak dipakai lagi untuk Ovi.
 - Konten Ovilliator **tidak perlu izin pemilik per item**: yang lolos tiga pemeriksa (konten kreator, pemeriksa produk, editor brand) langsung dijadwalkan.
 - Affiliate maksimal 1 posting per platform setiap 3 hari, promo ≤30% per minggu, penanda affiliate di baris pertama, link affiliate hanya di balasan Threads. Tidak ada affiliate di hari libur besar dan hari belanja besar.
 - Topik yang sama tidak diulang dalam 7 hari.

@@ -1,3 +1,14 @@
+# Status: Buffer tidak dipakai lagi untuk Ovi (2 Jan 2027)
+
+Keputusan pemilik 2 Jan 2027: **semua platform Ovi (Instagram, Threads, YouTube, TikTok) lewat Metricool.**
+Slot Buffer dipakai untuk akun lain. Pada 2 Jan, 12 posting Ovi yang tersisa di antrean Buffer
+(IG + Threads hari 3–7 dan 9 Jan) ditayangkan saat itu juga; versi Metricool-nya dikembalikan ke draft
+supaya tidak dobel. Saluran Ovi di Buffer diputus oleh pemilik lewat UI Buffer.
+
+Catatan lama di bawah hanya arsip.
+
+---
+
 # Pindah Instagram, Threads, YouTube ke Buffer
 
 Keputusan pemilik 25 Des 2026: **TikTok tetap di Metricool**; Instagram, Threads, dan YouTube pindah ke Buffer.

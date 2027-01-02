@@ -12,8 +12,8 @@ Target angka ditetapkan di evaluasi besar 23 Jan dari data bulan pertama, tidak 
 ## Pembagian harian (tetap, keputusan pemilik)
 | Platform | Jumlah | Jam WIB | Alat | Isi slot |
 |---|---|---|---|---|
-| Instagram | 3 | 10.00 / 15.00 / 19.00 | Buffer | 10.00 tips cepat (1–2 kartu) · 15.00 kuis atau hitung pendek · 19.00 **topik utama** (carousel 5 slide/reels) |
-| Threads | 3 | 10.00 / 15.00 / 19.00 | Buffer | 10.00 pertanyaan pagi · 15.00 versi teks topik · 19.00 **topik utama** (link affiliate hanya di balasan) |
+| Instagram | 3 | 10.00 / 15.00 / 19.00 | Metricool | 10.00 tips cepat (1–2 kartu) · 15.00 kuis atau hitung pendek · 19.00 **topik utama** (carousel 5 slide/reels) |
+| Threads | 3 | 10.00 / 15.00 / 19.00 | Metricool | 10.00 pertanyaan pagi · 15.00 versi teks topik · 19.00 **topik utama** (link affiliate hanya di balasan) |
 | YouTube Shorts | 4 | 10.00 / 15.00 / 19.00 / 23.00 | Metricool | 10.00 tips cepat · 15.00 kuis · 19.00 **topik utama** · 23.00 "1 pengingat sebelum tidur" atau klip lama dengan hook baru (topik >7 hari) |
 | TikTok | 1 | 19.30 | Metricool | versi video topik utama |
 
@@ -206,11 +206,11 @@ Target angka ditetapkan di evaluasi besar 23 Jan dari data bulan pertama, tidak 
 
 ## Risiko yang sudah diketahui
 - Metricool pernah kena "account limit" (27–31 Des). Bila terulang, YouTube dan TikTok diprioritaskan dan pemilik diberi tahu hari itu juga.
-- Buffer paket gratis hanya bisa menampung 10 posting terjadwal, jadi antrean diisi ±3 hari ke depan.
-- Rutinitas pagi berhenti bila Buffer atau Metricool meminta persetujuan per aksi sementara pemilik tidak ada.
+- Sejak 2 Jan 2027 semua platform lewat Metricool; Buffer tidak dipakai lagi untuk Ovi.
+- Rutinitas pagi berhenti bila Metricool meminta persetujuan per aksi sementara pemilik tidak ada.
 
 ## Yang dibutuhkan dari pemilik
-1. Izinkan Buffer dan Metricool menulis tanpa persetujuan per aksi, supaya rutinitas pagi tidak macet.
+1. Izinkan Metricool menulis tanpa persetujuan per aksi, supaya rutinitas pagi tidak macet.
 2. Balas komentar dalam 1 jam pertama setelah tayang.
 3. Pastikan link di bio Instagram aktif sebelum posting affiliate.
 4. Konfirmasi tanggal libur Lebaran setelah sidang isbat, supaya jadwal minggu 6–8 bisa dikunci.

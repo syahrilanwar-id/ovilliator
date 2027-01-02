@@ -356,7 +356,7 @@ Ovi bisa dapat komisi dari pembelian lewat link ini. Harga dicek 26 Des, cek lag
   <div class="in">
     <h2>Lolos tiga pemeriksa, baru tayang</h2>
     <p class="lead">Untuk Ovilliator, konten yang lolos ketiga pemeriksa langsung dijadwalkan tanpa menunggu izin pemilik per item.</p>
-    <div class="flow"><span>Konten kreator Ovi</span><i>→</i><span>Pemeriksa produk Ovi</span><i>→</i><span>Editor brand Ovi</span><i>→</i><span>Jadwal (Buffer / Metricool)</span></div>
+    <div class="flow"><span>Konten kreator Ovi</span><i>→</i><span>Pemeriksa produk Ovi</span><i>→</i><span>Editor brand Ovi</span><i>→</i><span>Jadwal di Metricool</span></div>
     <ul class="check" id="check"></ul>
   </div>
 </section>
@@ -384,7 +384,7 @@ document.getElementById('sw').innerHTML=sw.map(([h,n,u])=>`<div><div class="c" s
 const wk=[['Min','Tanya Ovi'],['Sen','Hitung Bareng'],['Sel','Mitos Belanja'],['Rab','Duel / Skor Ovi',1],['Kam','Gak Perlu Beli'],['Jum','Kuis Hemat'],['Sab','Solusi 3 Budget',1]];
 document.getElementById('week').innerHTML=wk.map(([d,t,a])=>`<div class="${a?'aff':''}"><b>${d}</b>${t}${a?'<em>boleh affiliate</em>':''}</div>`).join('');
 
-const sc=[['Instagram','Buffer',['10.00','15.00','19.00']],['Threads','Buffer',['10.00','15.00','19.00']],['YouTube Shorts','Metricool',['10.00','15.00','19.00','23.00']],['TikTok','Metricool',['19.30']]];
+const sc=[['Instagram','Metricool',['10.00','15.00','19.00']],['Threads','Metricool',['10.00','15.00','19.00']],['YouTube Shorts','Metricool',['10.00','15.00','19.00','23.00']],['TikTok','Metricool',['19.30']]];
 document.getElementById('sched').innerHTML=sc.map(([p,t,j])=>`<div class="r"><div><b>${p}</b><small>lewat ${t}</small></div><div class="t">${j.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 
 const ban=['Mengarang harga, rating, jumlah terjual, ulasan, testimoni, atau "data menunjukkan" tanpa sumber','Klaim mutlak: pasti, instan, 100%, dijamin, atau menjanjikan penghasilan','Mengaku manusia atau mengarang pengalaman memakai produk','Menutupi kerja sama komersial atau lupa penanda affiliate','Ulasan produk tanpa satu pun kekurangan','Obat, suplemen, perawatan medis, investasi, atau keuangan berisiko','Produk ilegal, palsu/KW, atau yang dilarang platform','Spam, bot, beli followers atau like, mass-DM','Musik, gambar, atau video tanpa lisensi; meniru kreator lain','Mengubah atau membuat ulang wajah Ovi'];
