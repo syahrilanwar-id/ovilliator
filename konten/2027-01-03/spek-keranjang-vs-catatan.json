@@ -1,0 +1,30 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Tips Pintar",
+   "title": "Keranjang bukan tempat menyimpan keinginan",
+   "body": "Setiap buka aplikasi, isi keranjang ikut kelihatan dan memanggil.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Aturan Ovi",
+   "title": "Keranjang: yang mau dibeli minggu ini",
+   "body": "Sudah ada budget-nya dan kamu tahu kapan memakainya.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Aturan Ovi",
+   "title": "Catatan: yang masih nanti dulu",
+   "body": "Tulis nama, harga, dan tanggal mencatatnya. Lihat lagi minggu depan.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Catatan di HP diam saja",
+   "body": "Aplikasi belanja bisa mengingatkan isi keranjang. Catatan tidak, jadi kamu yang memutuskan.",
+   "cta": "Simpan & coba malam ini"
+  }
+ ],
+ "detik_per_slide": 4.5
+}

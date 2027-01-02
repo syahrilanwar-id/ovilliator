@@ -1,0 +1,18 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Tips Pintar",
+   "title": "3 tanda barang di keranjang cuma godaan",
+   "body": "Cek satu-satu sebelum checkout. Kalau kena satu saja, tunda dulu.",
+   "cta": "Geser >"
+  },
+  {
+   "label": "Cek keranjangmu",
+   "title": "Tunda kalau...",
+   "body": "1. Kamu lupa kenapa memasukkannya\n2. Masuk gara-gara promo kilat\n3. Belum tahu kapan dipakai",
+   "cta": "Simpan & cek keranjangmu"
+  }
+ ],
+ "detik_per_slide": 5.5
+}

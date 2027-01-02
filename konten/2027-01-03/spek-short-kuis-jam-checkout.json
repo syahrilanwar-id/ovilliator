@@ -1,0 +1,18 @@
+{
+ "format": "ig",
+ "slides": [
+  {
+   "label": "Kuis Ovi",
+   "title": "Kapan kamu paling sering checkout iseng?",
+   "body": "A. Tengah malam\nB. Habis gajian\nC. Pas nonton live jualan\nD. Pas lagi bosan",
+   "cta": "Tonton sampai habis"
+  },
+  {
+   "label": "Jujurnya Ovi",
+   "title": "Tahu jamnya, lebih gampang ditahan",
+   "body": "Di jam itu, coba matikan notifikasi belanja atau jauhkan HP sebentar.",
+   "cta": "Komen A, B, C, atau D"
+  }
+ ],
+ "detik_per_slide": 5.5
+}
